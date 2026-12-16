@@ -1,17 +1,17 @@
 // listings.js — AUTO-GENERATED. Do not edit manually.
 // Source: MarketCheck API — ZIP 07762, 50 mi radius.
-// Last updated: 2026-12-15 05:45 UTC
+// Last updated: 2026-12-16 03:58 UTC
 
 const LISTINGS = [
   {
-    "id": "7JRL12TL6RG308274-c583a8c1-30ce",
+    "id": "7JRL12TL1RG290511-f0ac03d3-dab2",
     "year": 2024,
     "trim": "Plus",
     "trimCategory": "",
     "engine": "",
     "drivetrain": "FWD",
-    "price": 33792,
-    "mileage": 23060,
+    "price": 31245,
+    "mileage": 32672,
     "color": "N/A",
     "colorCategory": "",
     "location": "Manasquan, NJ",
@@ -20,18 +20,18 @@ const LISTINGS = [
     "dealer": "Volvo Cars Manasquan",
     "features": [],
     "notes": "",
-    "image": "https://pictures.dealer.com/v/volvocarsmanasquanvcna/1406/e6cd8511bd8e96710ba8375cb898c2fex.jpg?impolicy=downsize_bkpt&imdensity=1&w=1024",
-    "listingUrl": "https://www.volvocarsmanasquan.com/certified/Volvo/2024-Volvo-S60-Manasquan-e96445c2ac18317c333ce9bd21c6c903.htm"
+    "image": "https://pictures.dealer.com/v/volvocarsmanasquanvcna/1871/fd90ed67e9dc6c07a3a9610c20d3d8eex.jpg?impolicy=downsize_bkpt&imdensity=1&w=1024",
+    "listingUrl": "https://www.volvocarsmanasquan.com/certified/Volvo/2024-Volvo-S60-Manasquan-216b3d94ac1827bd9540ac67fb0ba6a9.htm"
   },
   {
-    "id": "7JRL12FL6RG282805-f6d60960-442b",
+    "id": "7JRL12TM0RG303497-10b67a5c-e1f3",
     "year": 2024,
-    "trim": "Plus",
+    "trim": "Ultimate",
     "trimCategory": "",
     "engine": "",
     "drivetrain": "FWD",
-    "price": 31112,
-    "mileage": 28618,
+    "price": 40874,
+    "mileage": 4560,
     "color": "N/A",
     "colorCategory": "",
     "location": "Manasquan, NJ",
@@ -40,8 +40,28 @@ const LISTINGS = [
     "dealer": "Volvo Cars Manasquan",
     "features": [],
     "notes": "",
-    "image": "https://pictures.dealer.com/v/volvocarsmanasquanvcna/0499/35fb38b6a472ec25a440d9f5a212b519x.jpg?impolicy=downsize_bkpt&imdensity=1&w=1024",
-    "listingUrl": "https://www.volvocarsmanasquan.com/certified/Volvo/2024-Volvo-S60-Manasquan-5a1a33f7ac183e41ab1f3dd1ab169d43.htm"
+    "image": "https://pictures.dealer.com/v/volvocarsmanasquanvcna/0907/90469cb295fbb91ba5126c40d70ccb67x.jpg?impolicy=downsize_bkpt&imdensity=1&w=1024",
+    "listingUrl": "https://www.volvocarsmanasquan.com/used/Volvo/2024-Volvo-S60-Manasquan-1f781b40ac183d35f9ee96436316cd7c.htm"
+  },
+  {
+    "id": "7JRL12GC2SG364373-ddd5928e-d633",
+    "year": 2025,
+    "trim": "Plus",
+    "trimCategory": "",
+    "engine": "",
+    "drivetrain": "FWD",
+    "price": 40610,
+    "mileage": 6864,
+    "color": "N/A",
+    "colorCategory": "",
+    "location": "Manasquan, NJ",
+    "lat": 40.125784,
+    "lng": -74.068956,
+    "dealer": "Volvo Cars Manasquan",
+    "features": [],
+    "notes": "",
+    "image": "https://pictures.dealer.com/v/volvocarsmanasquanvcna/1541/24568bd92dd68950f50342dcde2a2303x.jpg?impolicy=downsize_bkpt&imdensity=1&w=1024",
+    "listingUrl": "https://www.volvocarsmanasquan.com/certified/Volvo/2025-Volvo-S60-Manasquan-558995afac1823fb325e6ec7529be248.htm"
   },
   {
     "id": "7JRL12FK3RG304069-b5b41feb-cd4d",
@@ -84,6 +104,26 @@ const LISTINGS = [
     "listingUrl": "https://www.volvocarsmanasquan.com/used/Volvo/2018-Volvo-S60-Cross-Country-Manasquan-35caed19ac1808fcfd0c708f1adda2e6.htm"
   },
   {
+    "id": "7JRL12TL6RG308274-c583a8c1-30ce",
+    "year": 2024,
+    "trim": "Plus",
+    "trimCategory": "",
+    "engine": "",
+    "drivetrain": "FWD",
+    "price": 33792,
+    "mileage": 23060,
+    "color": "N/A",
+    "colorCategory": "",
+    "location": "Manasquan, NJ",
+    "lat": 40.125784,
+    "lng": -74.068956,
+    "dealer": "Volvo Cars Manasquan",
+    "features": [],
+    "notes": "",
+    "image": "https://pictures.dealer.com/v/volvocarsmanasquanvcna/1406/e6cd8511bd8e96710ba8375cb898c2fex.jpg?impolicy=downsize_bkpt&imdensity=1&w=1024",
+    "listingUrl": "https://www.volvocarsmanasquan.com/certified/Volvo/2024-Volvo-S60-Manasquan-e96445c2ac18317c333ce9bd21c6c903.htm"
+  },
+  {
     "id": "7JRL12TM4RG282797-a1dd2c4f-55c3",
     "year": 2024,
     "trim": "Ultimate",
@@ -122,25 +162,5 @@ const LISTINGS = [
     "notes": "",
     "image": "https://pictures.dealer.com/v/volvocarsmanasquanvcna/1425/3a020df14f3a9388e907c8c6e1b4e8d7x.jpg?impolicy=downsize_bkpt&imdensity=1&w=1024",
     "listingUrl": "https://www.volvocarsmanasquan.com/certified/Volvo/2024-Volvo-S60-Manasquan-461910eaac183e6b779161e59f839649.htm"
-  },
-  {
-    "id": "7JRL12FK3RG287290-a62316f4-c996",
-    "year": 2024,
-    "trim": "Core",
-    "trimCategory": "",
-    "engine": "",
-    "drivetrain": "FWD",
-    "price": 29051,
-    "mileage": 28225,
-    "color": "N/A",
-    "colorCategory": "",
-    "location": "Manasquan, NJ",
-    "lat": 40.125784,
-    "lng": -74.068956,
-    "dealer": "Volvo Cars Manasquan",
-    "features": [],
-    "notes": "",
-    "image": "https://pictures.dealer.com/v/volvocarsmanasquanvcna/1153/3499d0b7d121534447202809a0974234x.jpg?impolicy=downsize_bkpt&imdensity=1&w=1024",
-    "listingUrl": "https://www.volvocarsmanasquan.com/certified/Volvo/2024-Volvo-S60-Manasquan-4619140aac181d126e686eeb5657a2d9.htm"
   }
 ];
