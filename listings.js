@@ -1,6 +1,6 @@
 // listings.js — AUTO-GENERATED. Do not edit manually.
 // Source: MarketCheck API — ZIP 07762, 50 mi radius.
-// Last updated: 2026-12-29 03:17 UTC
+// Last updated: 2026-12-29 16:50 UTC
 
 const LISTINGS = [
   {
